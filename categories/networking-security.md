@@ -4,32 +4,32 @@
 
 | Repository | 中文描述 | Stars | Classifier | Status | Last push |
 |---|---|---:|---|---|---|
-| [fatedier/frp](https://github.com/fatedier/frp) | 快速内网穿透反向代理工具，支持NAT和防火墙后的服务暴露 | 110,924 | 🤖 AI | 🔥 Active | 2026-12-01 |
-| [juanfont/headscale](https://github.com/juanfont/headscale) | 开源自托管的Tailscale控制服务器实现，支持WireGuard | 46,314 | 🤖 AI | 🔥 Active | 2026-12-01 |
-| [ehang-io/nps](https://github.com/ehang-io/nps) | 轻量级高性能内网穿透代理服务器，支持多种协议转发和Web管理端 | 34,260 | 🤖 AI | 🕰️ Stable | 2024-05-30 |
-| [jumpserver/jumpserver](https://github.com/jumpserver/jumpserver) | 开源堡垒机平台，提供SSH、RDP、Kubernetes等终端的安全访问管理 | 32,069 | 🤖 AI | 🔥 Active | 2026-12-01 |
-| [netbirdio/netbird](https://github.com/netbirdio/netbird) | 基于WireGuard的安全覆盖网络，支持SSO MFA和细粒度访问控制 | 31,441 | 🤖 AI | 🔥 Active | 2026-12-01 |
-| [XIU2/CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest) | 测试Cloudflare CDN延迟和速度，获取最优IP地址的工具 | 30,402 | 🤖 AI | 🔥 Active | 2026-09-15 |
-| [mack-a/v2ray-agent](https://github.com/mack-a/v2ray-agent) | 支持多种代理协议的一键安装脚本工具 | 22,542 | 🤖 AI | 🔥 Active | 2026-11-30 |
-| [dromara/Sa-Token](https://github.com/dromara/Sa-Token) | 一站式Java权限认证框架支持登录鉴权与单点登录 | 19,146 | 🤖 AI | 🔥 Active | 2026-11-18 |
-| [vaxilu/x-ui](https://github.com/vaxilu/x-ui) | 支持多协议多用户的Xray代理管理面板 | 19,064 | 🤖 AI | 🕰️ Stable | 2024-08-19 |
-| [KaringX/karing](https://github.com/KaringX/karing) | 简单强大的代理工具，支持clash和sing-box路由规则 | 16,448 | 🤖 AI | 🔥 Active | 2026-12-01 |
-| [EasyTier/EasyTier](https://github.com/EasyTier/EasyTier) | 简单去中心化的Mesh VPN，支持WireGuard协议和NAT穿透 | 15,153 | 🤖 AI | 🔥 Active | 2026-11-29 |
-| [apsdehal/awesome-ctf](https://github.com/apsdehal/awesome-ctf) | A curated list of CTF frameworks, libraries, resources and softwares | 12,040 | ⚙️ Rule | 🕰️ Stable | 2024-07-22 |
-| [gravitl/netmaker](https://github.com/gravitl/netmaker) | 基于WireGuard的自动化虚拟网络工具，支持零信任和安全远程访问 | 11,889 | 🤖 AI | 🔥 Active | 2026-12-01 |
-| [hq450/fancyss_history_package](https://github.com/hq450/fancyss_history_package) | 科学上网代理插件的离线安装包存储仓库 | 11,036 | 🤖 AI | ✅ Maintained | 2026-05-20 |
-| [TooTallNate/Java-WebSocket](https://github.com/TooTallNate/Java-WebSocket) | 纯Java实现的WebSocket客户端和服务端库 | 10,797 | 🤖 AI | ✅ Maintained | 2026-01-13 |
-| [zardus/ctf-tools](https://github.com/zardus/ctf-tools) | Some setup scripts for security research tools. | 9,592 | ⚙️ Rule | 🔥 Active | 2026-11-14 |
+| [fatedier/frp](https://github.com/fatedier/frp) | 快速内网穿透反向代理工具，支持NAT和防火墙后的服务暴露 | 110,955 | 🤖 AI | 🔥 Active | 2026-12-01 |
+| [juanfont/headscale](https://github.com/juanfont/headscale) | 开源自托管的Tailscale控制服务器实现，支持WireGuard | 46,352 | 🤖 AI | 🔥 Active | 2026-12-03 |
+| [ehang-io/nps](https://github.com/ehang-io/nps) | 轻量级高性能内网穿透代理服务器，支持多种协议转发和Web管理端 | 34,257 | 🤖 AI | 🕰️ Stable | 2024-05-30 |
+| [jumpserver/jumpserver](https://github.com/jumpserver/jumpserver) | 开源堡垒机平台，提供SSH、RDP、Kubernetes等终端的安全访问管理 | 32,076 | 🤖 AI | 🔥 Active | 2026-12-02 |
+| [netbirdio/netbird](https://github.com/netbirdio/netbird) | 基于WireGuard的安全覆盖网络，支持SSO MFA和细粒度访问控制 | 31,476 | 🤖 AI | 🔥 Active | 2026-12-02 |
+| [XIU2/CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest) | 测试Cloudflare CDN延迟和速度，获取最优IP地址的工具 | 30,433 | 🤖 AI | 🔥 Active | 2026-09-15 |
+| [mack-a/v2ray-agent](https://github.com/mack-a/v2ray-agent) | 支持多种代理协议的一键安装脚本工具 | 22,544 | 🤖 AI | 🔥 Active | 2026-11-30 |
+| [dromara/Sa-Token](https://github.com/dromara/Sa-Token) | 一站式Java权限认证框架支持登录鉴权与单点登录 | 19,143 | 🤖 AI | 🔥 Active | 2026-11-18 |
+| [vaxilu/x-ui](https://github.com/vaxilu/x-ui) | 支持多协议多用户的Xray代理管理面板 | 19,063 | 🤖 AI | 🕰️ Stable | 2024-08-19 |
+| [KaringX/karing](https://github.com/KaringX/karing) | 简单强大的代理工具，支持clash和sing-box路由规则 | 16,466 | 🤖 AI | 🔥 Active | 2026-12-02 |
+| [EasyTier/EasyTier](https://github.com/EasyTier/EasyTier) | 简单去中心化的Mesh VPN，支持WireGuard协议和NAT穿透 | 15,190 | 🤖 AI | 🔥 Active | 2026-12-02 |
+| [apsdehal/awesome-ctf](https://github.com/apsdehal/awesome-ctf) | A curated list of CTF frameworks, libraries, resources and softwares | 12,045 | ⚙️ Rule | 🕰️ Stable | 2024-07-22 |
+| [gravitl/netmaker](https://github.com/gravitl/netmaker) | 基于WireGuard的自动化虚拟网络工具，支持零信任和安全远程访问 | 11,891 | 🤖 AI | 🔥 Active | 2026-12-01 |
+| [hq450/fancyss_history_package](https://github.com/hq450/fancyss_history_package) | 科学上网代理插件的离线安装包存储仓库 | 11,037 | 🤖 AI | ✅ Maintained | 2026-05-20 |
+| [TooTallNate/Java-WebSocket](https://github.com/TooTallNate/Java-WebSocket) | 纯Java实现的WebSocket客户端和服务端库 | 10,796 | 🤖 AI | ✅ Maintained | 2026-01-13 |
+| [zardus/ctf-tools](https://github.com/zardus/ctf-tools) | Some setup scripts for security research tools. | 9,595 | ⚙️ Rule | 🔥 Active | 2026-12-02 |
 | [wulabing/Xray_onekey](https://github.com/wulabing/Xray_onekey) | 基于Nginx的Xray VLESS+XTLS代理一键安装脚本 | 9,263 | 🤖 AI | ✅ Maintained | 2026-08-15 |
-| [Genymobile/gnirehtet](https://github.com/Genymobile/gnirehtet) | 为Android设备提供反向网络共享的工具 | 8,107 | 🤖 AI | 🕰️ Stable | 2024-08-11 |
-| [Jrohy/multi-v2ray](https://github.com/Jrohy/multi-v2ray) | v2ray和xray多用户管理部署程序，支持多种协议 | 6,923 | 🤖 AI | 🕰️ Stable | 2024-02-24 |
+| [Genymobile/gnirehtet](https://github.com/Genymobile/gnirehtet) | 为Android设备提供反向网络共享的工具 | 8,111 | 🤖 AI | 🕰️ Stable | 2024-08-11 |
+| [Jrohy/multi-v2ray](https://github.com/Jrohy/multi-v2ray) | v2ray和xray多用户管理部署程序，支持多种协议 | 6,922 | 🤖 AI | 🕰️ Stable | 2024-02-24 |
 | [proxysu/ProxySU](https://github.com/proxysu/ProxySU) | 支持多种代理协议的一键安装工具，适用于Windows系统 | 5,718 | 🤖 AI | ✅ Maintained | 2026-08-12 |
 | [rootphantomer/Blasting_dictionary](https://github.com/rootphantomer/Blasting_dictionary) | 用于暴力破解的密码字典集合 | 5,304 | 🤖 AI | ⚠️ Stale | 2022-03-21 |
-| [emqx/MQTTX](https://github.com/emqx/MQTTX) | 功能强大的MQTT 5.0客户端工具箱，支持桌面CLI和WebSocket | 5,114 | 🤖 AI | 🔥 Active | 2026-11-30 |
-| [xubiaolin/docker-zerotier-planet](https://github.com/xubiaolin/docker-zerotier-planet) | 使用Docker快速私有部署ZeroTier Planet服务 | 4,086 | 🤖 AI | 🔥 Active | 2026-11-25 |
+| [emqx/MQTTX](https://github.com/emqx/MQTTX) | 功能强大的MQTT 5.0客户端工具箱，支持桌面CLI和WebSocket | 5,115 | 🤖 AI | 🔥 Active | 2026-12-02 |
+| [xubiaolin/docker-zerotier-planet](https://github.com/xubiaolin/docker-zerotier-planet) | 使用Docker快速私有部署ZeroTier Planet服务 | 4,087 | 🤖 AI | 🔥 Active | 2026-11-25 |
 | [conwnet/wpa-dictionary](https://github.com/conwnet/wpa-dictionary) | 用于WiFi密码暴力破解的WPA和WPA2密码字典 | 3,942 | 🤖 AI | ⚠️ Stale | 2022-01-25 |
-| [Openwrt-Passwall/openwrt-passwall2](https://github.com/Openwrt-Passwall/openwrt-passwall2) | OpenWrt路由器上的网络代理和科学上网插件 | 3,841 | 🤖 AI | 🔥 Active | 2026-12-01 |
-| [mofeng-git/One-KVM](https://github.com/mofeng-git/One-KVM) | One-KVM Rust 是一个用 Rust 编写的轻量级 IP-KVM 解决方案，可通过网络远程管理服务器和工作站，实现 BIOS 级远程控制。One-KVM Rust  is a lightweight IP-KVM solution written in Rust. It lets you manage servers and workstations over the network, including at BIOS level. | 2,646 | ⚙️ Rule | 🔥 Active | 2026-11-28 |
+| [Openwrt-Passwall/openwrt-passwall2](https://github.com/Openwrt-Passwall/openwrt-passwall2) | OpenWrt路由器上的网络代理和科学上网插件 | 3,847 | 🤖 AI | 🔥 Active | 2026-12-02 |
+| [mofeng-git/One-KVM](https://github.com/mofeng-git/One-KVM) | One-KVM Rust 是一个用 Rust 编写的轻量级 IP-KVM 解决方案，可通过网络远程管理服务器和工作站，实现 BIOS 级远程控制。One-KVM Rust  is a lightweight IP-KVM solution written in Rust. It lets you manage servers and workstations over the network, including at BIOS level. | 2,647 | ⚙️ Rule | 🔥 Active | 2026-11-28 |
 | [Crypto-Cat/CTF](https://github.com/Crypto-Cat/CTF) | CTF challenge (mostly pwn) files, scripts etc | 2,606 | ⚙️ Rule | ✅ Maintained | 2026-02-11 |
 | [chrisk44/Hijacker](https://github.com/chrisk44/Hijacker) | Android平台无线安全工具GUI应用，集成Aircrack和Reaver等工具 | 2,600 | 🤖 AI | 📦 Archived | 2020-08-26 |
 | [zfl9/ss-tproxy](https://github.com/zfl9/ss-tproxy) | 支持Shadowsocks、V2Ray、Trojan等多种协议的透明代理配置脚本 | 2,392 | 🤖 AI | ✅ Maintained | 2026-01-15 |
@@ -42,7 +42,7 @@
 | [Nicky213Zhang/WeChatAssist](https://github.com/Nicky213Zhang/WeChatAssist) | 基于辅助服务自动操作微信的Android应用 | 395 | 🤖 AI | ⚠️ Stale | 2018-01-23 |
 | [v5tech/oltu-oauth2-example](https://github.com/v5tech/oltu-oauth2-example) | 基于Apache Oltu搭建OAuth2授权服务器与客户端示例 | 344 | 🤖 AI | ⚠️ Stale | 2022-12-16 |
 | [aturl/awesome-anti-gfw](https://github.com/aturl/awesome-anti-gfw) | 突破网络审查和封锁的开源工具清单，涵盖VPN代理隧道等 | 327 | 🤖 AI | ⚠️ Stale | 2022-06-01 |
-| [xiaoyunjie/openvpn-cms-flask](https://github.com/xiaoyunjie/openvpn-cms-flask) | 基于OpenVPN的Web管理系统，前后端分离设计 | 322 | 🤖 AI | 🕰️ Stable | 2025-06-20 |
+| [xiaoyunjie/openvpn-cms-flask](https://github.com/xiaoyunjie/openvpn-cms-flask) | 基于OpenVPN的Web管理系统，前后端分离设计 | 323 | 🤖 AI | 🕰️ Stable | 2025-06-20 |
 | [dnomd343/XProxy](https://github.com/dnomd343/XProxy) | 虚拟旁路由网关，支持内网设备IPv4和IPv6双栈透明代理 | 225 | 🤖 AI | 🕰️ Stable | 2025-07-27 |
 | [luxiaok/DNSmasqWeb](https://github.com/luxiaok/DNSmasqWeb) | 基于DNSmasq的DNS解析与DHCP地址分配管理系统 | 224 | 🤖 AI | ⚠️ Stale | 2017-09-30 |
 | [kmahyyg/ztncui-aio](https://github.com/kmahyyg/ztncui-aio) | 自托管ZeroTier虚拟网络解决方案，支持SD-WAN功能 | 193 | 🤖 AI | 📦 Archived | 2025-11-24 |
