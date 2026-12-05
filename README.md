@@ -5,7 +5,7 @@
 **总计 493 个项目** · 🤖 AI 448 · 📌 Manual 6 · ⚙️ Rule 39
 中文描述 490/493 · 🔥 Active 238 · ⚠️ Stale 56 · 📦 Archived 20
 
-最后同步：`2026-12-04 03:17 UTC`
+最后同步：`2026-12-05 10:51 UTC`
 
 ## 分类
 
@@ -21,9 +21,9 @@
 | Dev Tools | IDE、CLI、调试、代码分析与开发效率工具 | 83 | [查看](categories/dev-tools.md) |
 | DevOps / Cloud | 容器、云原生、基础设施与运维自动化 | 21 | [查看](categories/devops-cloud.md) |
 | Embedded / Hardware | MCU、嵌入式、固件、电子与硬件开发 | 10 | [查看](categories/embedded-hardware.md) |
-| Networking / Security | 网络、代理、VPN、安全与渗透测试 | 45 | [查看](categories/networking-security.md) |
+| Networking / Security | 网络、代理、VPN、安全与渗透测试 | 44 | [查看](categories/networking-security.md) |
 | Learning / Resources | 教程、书籍、Awesome 列表、数据集与学习资料 | 81 | [查看](categories/learning-resources.md) |
-| Other | 暂未归入其他主题的项目 | 39 | [查看](categories/other.md) |
+| Other | 暂未归入其他主题的项目 | 40 | [查看](categories/other.md) |
 
 ## AI 元数据
 
