@@ -4,12 +4,12 @@
 
 | Repository | 中文描述 | Stars | Classifier | Status | Last push |
 |---|---|---:|---|---|---|
-| [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) | 从文本生成流程图时序图等图表的可视化工具，类似Markdown语法 | 91,415 | 🤖 AI | 🔥 Active | 2026-12-11 |
-| [dataease/dataease](https://github.com/dataease/dataease) | 人人可用的开源BI工具，支持数据可视化和商业智能分析 | 24,780 | 🤖 AI | 🔥 Active | 2026-12-11 |
-| [microsoft/data-formulator](https://github.com/microsoft/data-formulator) | AI驱动的数据分析系统，支持数据连接探索和可视化 | 17,764 | 🤖 AI | 🔥 Active | 2026-12-11 |
-| [pyecharts/pyecharts](https://github.com/pyecharts/pyecharts) | Python Echarts绘图库，支持丰富的交互式图表可视化 | 15,787 | 🤖 AI | 🔥 Active | 2026-12-11 |
+| [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) | 从文本生成流程图时序图等图表的可视化工具，类似Markdown语法 | 91,424 | 🤖 AI | 🔥 Active | 2026-12-12 |
+| [dataease/dataease](https://github.com/dataease/dataease) | 人人可用的开源BI工具，支持数据可视化和商业智能分析 | 24,782 | 🤖 AI | 🔥 Active | 2026-12-12 |
+| [microsoft/data-formulator](https://github.com/microsoft/data-formulator) | AI驱动的数据分析系统，支持数据连接探索和可视化 | 17,766 | 🤖 AI | 🔥 Active | 2026-12-12 |
+| [pyecharts/pyecharts](https://github.com/pyecharts/pyecharts) | Python Echarts绘图库，支持丰富的交互式图表可视化 | 15,786 | 🤖 AI | 🔥 Active | 2026-12-11 |
 | [datajuicer/data-juicer](https://github.com/datajuicer/data-juicer) | 面向基础模型的数据处理工具，支持数据分析和可视化流水线 | 7,317 | 🤖 AI | 🔥 Active | 2026-12-11 |
-| [mljar/mercury](https://github.com/mljar/mercury) | 将Jupyter笔记本转换为可分享Web应用的工具，无需前端重写 | 4,357 | 🤖 AI | 🔥 Active | 2026-10-26 |
+| [mljar/mercury](https://github.com/mljar/mercury) | 将Jupyter笔记本转换为可分享Web应用的工具，无需前端重写 | 4,359 | 🤖 AI | 🔥 Active | 2026-10-26 |
 | [mljar/plotai](https://github.com/mljar/plotai) | 使用ChatGPT在Python脚本或笔记本中直接创建Matplotlib图表的助手 | 361 | 📌 Manual | 🕰️ Stable | 2025-02-17 |
 | [nyanp/chat2plot](https://github.com/nyanp/chat2plot) | 通过对话与LLM交互生成数据可视化图表的工具 | 280 | 📌 Manual | ⚠️ Stale | 2023-11-19 |
 | [tingxueronghua/ChartLlama-code](https://github.com/tingxueronghua/ChartLlama-code) | ChartLlama图表理解与生成相关代码实现 | 254 | 🤖 AI | ⚠️ Stale | 2023-12-07 |

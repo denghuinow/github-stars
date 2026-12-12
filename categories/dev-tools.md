@@ -4,61 +4,61 @@
 
 | Repository | 中文描述 | Stars | Classifier | Status | Last push |
 |---|---|---:|---|---|---|
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 大规模搜索抓取和交互网页的上下文API，支持HTML转Markdown | 219,380 | 🤖 AI | 🔥 Active | 2026-12-11 |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown) | 将文件和Office文档转换为Markdown格式的Python工具 | 200,958 | 🤖 AI | 🔥 Active | 2026-12-03 |
-| [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | Android设备屏幕显示和控制工具，支持录制和镜像功能 | 157,119 | 🤖 AI | 🔥 Active | 2026-12-10 |
-| [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) | Spring Boot 框架，用于快速构建生产级 Spring 应用与服务 | 81,926 | 🤖 AI | 🔥 Active | 2026-12-11 |
-| [docling-project/docling](https://github.com/docling-project/docling) | 将文档转换为生成式AI就绪格式的工具，支持PDF Word PPT等格式 | 71,842 | 🤖 AI | 🔥 Active | 2026-12-11 |
-| [mozilla/pdf.js](https://github.com/mozilla/pdf.js) | 基于JavaScript的PDF文档渲染与阅读库 | 54,276 | 🤖 AI | 🔥 Active | 2026-12-11 |
-| [google/guava](https://github.com/google/guava) | Google提供的Java核心工具库，包含集合、缓存、并发等常用工具类 | 51,921 | 🤖 AI | 🔥 Active | 2026-12-11 |
-| [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 企业级AI低代码平台，支持一键生成前后端代码，内置AI聊天、知识库、流程编排等功能 | 48,779 | 🤖 AI | 🔥 Active | 2026-12-02 |
-| [alibaba/arthas](https://github.com/alibaba/arthas) | 阿里巴巴开源的Java诊断工具，支持在线监控、热更新和JVM问题排查 | 37,651 | 🤖 AI | 🔥 Active | 2026-12-01 |
-| [barry-ran/QtScrcpy](https://github.com/barry-ran/QtScrcpy) | 基于Qt的Android设备实时投屏与远程控制软件 | 33,251 | 🤖 AI | 🔥 Active | 2026-10-15 |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 大规模搜索抓取和交互网页的上下文API，支持HTML转Markdown | 219,691 | 🤖 AI | 🔥 Active | 2026-12-12 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | 将文件和Office文档转换为Markdown格式的Python工具 | 201,170 | 🤖 AI | 🔥 Active | 2026-12-03 |
+| [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | Android设备屏幕显示和控制工具，支持录制和镜像功能 | 157,180 | 🤖 AI | 🔥 Active | 2026-12-11 |
+| [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) | Spring Boot 框架，用于快速构建生产级 Spring 应用与服务 | 81,903 | 🤖 AI | 🔥 Active | 2026-12-12 |
+| [docling-project/docling](https://github.com/docling-project/docling) | 将文档转换为生成式AI就绪格式的工具，支持PDF Word PPT等格式 | 71,874 | 🤖 AI | 🔥 Active | 2026-12-12 |
+| [mozilla/pdf.js](https://github.com/mozilla/pdf.js) | 基于JavaScript的PDF文档渲染与阅读库 | 54,280 | 🤖 AI | 🔥 Active | 2026-12-11 |
+| [google/guava](https://github.com/google/guava) | Google提供的Java核心工具库，包含集合、缓存、并发等常用工具类 | 51,921 | 🤖 AI | 🔥 Active | 2026-12-12 |
+| [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 企业级AI低代码平台，支持一键生成前后端代码，内置AI聊天、知识库、流程编排等功能 | 48,783 | 🤖 AI | 🔥 Active | 2026-12-02 |
+| [alibaba/arthas](https://github.com/alibaba/arthas) | 阿里巴巴开源的Java诊断工具，支持在线监控、热更新和JVM问题排查 | 37,650 | 🤖 AI | 🔥 Active | 2026-12-01 |
+| [barry-ran/QtScrcpy](https://github.com/barry-ran/QtScrcpy) | 基于Qt的Android设备实时投屏与远程控制软件 | 33,265 | 🤖 AI | 🔥 Active | 2026-10-15 |
 | [alibaba/p3c](https://github.com/alibaba/p3c) | 阿里巴巴 Java 开发手册规范及 PMD 实现与 IDE 插件 | 30,847 | 🤖 AI | 🕰️ Stable | 2024-08-06 |
-| [redisson/redisson](https://github.com/redisson/redisson) | Redis和Valkey的Java客户端，提供分布式锁缓存队列等50多种对象和服务 | 24,440 | 🤖 AI | 🔥 Active | 2026-12-11 |
-| [marimo-team/marimo](https://github.com/marimo-team/marimo) | Python响应式笔记本，支持可复现实验SQL查询脚本执行和Git版本控制 | 24,019 | 🤖 AI | 🔥 Active | 2026-12-11 |
-| [Evil0ctal/Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) | 高性能异步抖音快手TikTok Bilibili数据爬取工具，支持API调用和在线批量解析下载 | Python | 21,872 | 🤖 AI | 🔥 Active |
-| [didi/DoKit](https://github.com/didi/DoKit) | 面向泛前端产品研发全生命周期的效率平台，支持性能监控与调试 | 20,409 | 🤖 AI | 🔥 Active | 2026-11-16 |
-| [APIJSON/APIJSON](https://github.com/APIJSON/APIJSON) | 🏆 Real-Time no-code, powerful and secure ORM 🚀  providing APIs and Docs without coding by Backend, and Frontend(Client) can customize response JSONs 🏆 实时 零代码、全功能、强安全 ORM 库 🚀 后端接口和文档零代码，前端(客户端) 定制返回 JSON 的数据和结构 | 18,380 | ⚙️ Rule | 🔥 Active | 2026-12-11 |
-| [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | 开源PR代码审查工具，自动审查Pull Request并提供改进建议 | 17,013 | 🤖 AI | 🔥 Active | 2026-12-07 |
-| [openimsdk/open-im-server](https://github.com/openimsdk/open-im-server) | 开源即时通讯服务器，支持聊天消息推送和群组功能 | 16,805 | 🤖 AI | 🔥 Active | 2026-11-17 |
-| [shuzheng/zheng](https://github.com/shuzheng/zheng) | 基于Spring的分布式微服务开发架构，提供权限管理、支付等公共模块 | 16,622 | 🤖 AI | 🔥 Active | 2026-12-03 |
+| [redisson/redisson](https://github.com/redisson/redisson) | Redis和Valkey的Java客户端，提供分布式锁缓存队列等50多种对象和服务 | 24,442 | 🤖 AI | 🔥 Active | 2026-12-11 |
+| [marimo-team/marimo](https://github.com/marimo-team/marimo) | Python响应式笔记本，支持可复现实验SQL查询脚本执行和Git版本控制 | 24,014 | 🤖 AI | 🔥 Active | 2026-12-12 |
+| [Evil0ctal/Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) | 高性能异步抖音快手TikTok Bilibili数据爬取工具，支持API调用和在线批量解析下载 | Python | 21,880 | 🤖 AI | 🔥 Active |
+| [didi/DoKit](https://github.com/didi/DoKit) | 面向泛前端产品研发全生命周期的效率平台，支持性能监控与调试 | 20,408 | 🤖 AI | 🔥 Active | 2026-11-16 |
+| [APIJSON/APIJSON](https://github.com/APIJSON/APIJSON) | 🏆 Real-Time no-code, powerful and secure ORM 🚀  providing APIs and Docs without coding by Backend, and Frontend(Client) can customize response JSONs 🏆 实时 零代码、全功能、强安全 ORM 库 🚀 后端接口和文档零代码，前端(客户端) 定制返回 JSON 的数据和结构 | 18,381 | ⚙️ Rule | 🔥 Active | 2026-12-11 |
+| [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | 开源PR代码审查工具，自动审查Pull Request并提供改进建议 | 17,033 | 🤖 AI | 🔥 Active | 2026-12-07 |
+| [openimsdk/open-im-server](https://github.com/openimsdk/open-im-server) | 开源即时通讯服务器，支持聊天消息推送和群组功能 | 16,806 | 🤖 AI | 🔥 Active | 2026-11-17 |
+| [shuzheng/zheng](https://github.com/shuzheng/zheng) | 基于Spring的分布式微服务开发架构，提供权限管理、支付等公共模块 | 16,623 | 🤖 AI | 🔥 Active | 2026-12-03 |
 | [ai-shifu/ChatALL](https://github.com/ai-shifu/ChatALL) | 同时与多个AI模型对话的桌面应用，便于对比不同模型的回答 | 16,493 | 🤖 AI | 📦 Archived | 2026-10-25 |
-| [android-hacker/VirtualXposed](https://github.com/android-hacker/VirtualXposed) | 无需root即可使用Xposed框架的Android应用，支持AOP和Hook开发 | 16,101 | 🤖 AI | 🕰️ Stable | 2024-03-08 |
-| [ConardLi/easy-dataset](https://github.com/ConardLi/easy-dataset) | 用于创建LLM微调RAG和评估数据集的强大工具 | 15,178 | 🤖 AI | ✅ Maintained | 2026-05-01 |
-| [siteboon/claudecodeui](https://github.com/siteboon/claudecodeui) | Claude Code的Web和移动端GUI界面，支持远程管理Claude Code会话和项目 | 14,981 | 🤖 AI | 🔥 Active | 2026-12-10 |
-| [JingMatrix/Vector](https://github.com/JingMatrix/Vector) | 现代Xposed框架，支持Arthook和Zygisk等特性 | 13,541 | 🤖 AI | 🔥 Active | 2026-12-07 |
+| [android-hacker/VirtualXposed](https://github.com/android-hacker/VirtualXposed) | 无需root即可使用Xposed框架的Android应用，支持AOP和Hook开发 | 16,109 | 🤖 AI | 🕰️ Stable | 2024-03-08 |
+| [ConardLi/easy-dataset](https://github.com/ConardLi/easy-dataset) | 用于创建LLM微调RAG和评估数据集的强大工具 | 15,179 | 🤖 AI | ✅ Maintained | 2026-05-01 |
+| [siteboon/claudecodeui](https://github.com/siteboon/claudecodeui) | Claude Code的Web和移动端GUI界面，支持远程管理Claude Code会话和项目 | 14,991 | 🤖 AI | 🔥 Active | 2026-12-10 |
+| [JingMatrix/Vector](https://github.com/JingMatrix/Vector) | 现代Xposed框架，支持Arthook和Zygisk等特性 | 13,554 | 🤖 AI | 🔥 Active | 2026-12-07 |
 | [clearw5/Auto.js](https://github.com/clearw5/Auto.js) | 安卓平台上的JavaScript编程IDE，用于自动化脚本和任务流开发 | 12,848 | 🤖 AI | 📦 Archived | 2023-02-11 |
-| [alex000kim/nsfw_data_scraper](https://github.com/alex000kim/nsfw_data_scraper) | 聚合图像数据用于训练NSFW图像分类器的脚本集合 | 12,661 | 🤖 AI | 🕰️ Stable | 2024-01-21 |
+| [alex000kim/nsfw_data_scraper](https://github.com/alex000kim/nsfw_data_scraper) | 聚合图像数据用于训练NSFW图像分类器的脚本集合 | 12,662 | 🤖 AI | 🕰️ Stable | 2024-01-21 |
 | [microsoft/promptflow](https://github.com/microsoft/promptflow) | 从原型到生产部署的LLM应用开发工具 | 11,290 | 🤖 AI | 🔥 Active | 2026-11-22 |
 | [Activiti/Activiti](https://github.com/Activiti/Activiti) | 轻量级工作流和业务流程管理平台，基于BPMN 2标准 | 10,559 | 🤖 AI | 🔥 Active | 2026-12-11 |
 | [flowable/flowable-engine](https://github.com/flowable/flowable-engine) | 高效的工作流与业务流程管理平台，支持BPMN标准 | 9,708 | 🤖 AI | 🔥 Active | 2026-12-10 |
-| [AirtestProject/Airtest](https://github.com/AirtestProject/Airtest) | 面向游戏和应用的UI自动化测试框架 | 9,691 | 🤖 AI | ✅ Maintained | 2026-03-23 |
+| [AirtestProject/Airtest](https://github.com/AirtestProject/Airtest) | 面向游戏和应用的UI自动化测试框架 | 9,692 | 🤖 AI | ✅ Maintained | 2026-03-23 |
 | [lihengming/spring-boot-api-project-seed](https://github.com/lihengming/spring-boot-api-project-seed) | 基于Spring Boot和MyBatis的种子项目，用于快速构建RESTful API | 9,667 | 🤖 AI | 🕰️ Stable | 2023-12-17 |
-| [pentaho/pentaho-kettle](https://github.com/pentaho/pentaho-kettle) | Pentaho数据集成ETL工具，用于数据抽取转换和加载 | 8,426 | 🤖 AI | 🔥 Active | 2026-12-11 |
+| [pentaho/pentaho-kettle](https://github.com/pentaho/pentaho-kettle) | Pentaho数据集成ETL工具，用于数据抽取转换和加载 | 8,427 | 🤖 AI | 🔥 Active | 2026-12-12 |
 | [hs-web/hsweb-framework](https://github.com/hs-web/hsweb-framework) | 基于Spring Boot的全响应式企业级后台管理系统基础框架 | 8,394 | 🤖 AI | 🔥 Active | 2026-12-08 |
-| [adithya-s-k/omniparse](https://github.com/adithya-s-k/omniparse) | 摄取解析和优化任意数据格式的工具，支持文档多媒体到GenAI框架 | 7,938 | 🤖 AI | ✅ Maintained | 2025-12-12 |
+| [adithya-s-k/omniparse](https://github.com/adithya-s-k/omniparse) | 摄取解析和优化任意数据格式的工具，支持文档多媒体到GenAI框架 | 7,937 | 🤖 AI | ✅ Maintained | 2025-12-12 |
 | [abel533/Mapper](https://github.com/abel533/Mapper) | 通用 MyBatis 插件，简化单表 CRUD 操作，提升 Java 开发效率 | 7,348 | 🤖 AI | ✅ Maintained | 2026-07-15 |
 | [PaddlePaddle/PaddleX](https://github.com/PaddlePaddle/PaddleX) | 基于PaddlePaddle的一站式开发工具，支持分类检测OCR语音识别等AI任务 | 6,315 | 🤖 AI | 🔥 Active | 2026-12-10 |
 | [opengoofy/hippo4j](https://github.com/opengoofy/hippo4j) | 支持动态变更监控报警的异步线程池框架，无需修改代码即可引入 | 6,004 | 🤖 AI | ✅ Maintained | 2026-03-12 |
 | [antiwork/shortest](https://github.com/antiwork/shortest) | 通过自然语言AI进行端到端测试的自动化测试框架 | 5,713 | 🤖 AI | 🔥 Active | 2026-11-29 |
 | [novicezk/midjourney-proxy](https://github.com/novicezk/midjourney-proxy) | 代理MidJourney的Discord频道，实现API形式调用AI绘图 | 5,374 | 🤖 AI | 🕰️ Stable | 2025-08-03 |
 | [apache/dubbo-spring-boot-project](https://github.com/apache/dubbo-spring-boot-project) | Apache Dubbo的Spring Boot集成项目，用于微服务RPC通信与治理 | 5,367 | 🤖 AI | ✅ Maintained | 2026-05-15 |
-| [BryceYuuu/RUN](https://github.com/BryceYuuu/RUN) | RUN · 润：中国护照持有人的海外移居手册。欧洲 36 国 111 条移民路线 + 13 个主要移民地区：数字游民签证、欧盟蓝卡、技术移民、留学转工作、创业自雇、投资居留，每条附官方来源，持续更新。 | 5,288 | ⚙️ Rule | 🔥 Active | 2026-12-04 |
+| [BryceYuuu/RUN](https://github.com/BryceYuuu/RUN) | RUN · 润：中国护照持有人的海外移居手册。欧洲 36 国 111 条移民路线 + 13 个主要移民地区：数字游民签证、欧盟蓝卡、技术移民、留学转工作、创业自雇、投资居留，每条附官方来源，持续更新。 | 5,289 | ⚙️ Rule | 🔥 Active | 2026-12-04 |
 | [baomidou/dynamic-datasource](https://github.com/baomidou/dynamic-datasource) | Spring Boot多数据源动态切换框架，支持主从分离和读写分离 | 5,190 | 🤖 AI | 🔥 Active | 2026-11-11 |
 | [rememberber/WePush](https://github.com/rememberber/WePush) | 支持微信短信邮件等多种渠道的批量消息推送工具，提供图形界面操作 | 4,689 | 🤖 AI | 🔥 Active | 2026-10-04 |
-| [SwanHubX/SwanLab](https://github.com/SwanHubX/SwanLab) | 开源AI训练跟踪和可视化工具，支持云和自托管，集成多种深度学习框架 | 4,451 | 🤖 AI | 🔥 Active | 2026-12-11 |
-| [alibaba/fastjson2](https://github.com/alibaba/fastjson2) | 高性能Java JSON序列化与反序列化库，支持JSONPath查询 | 4,436 | 🤖 AI | 🔥 Active | 2026-11-15 |
+| [SwanHubX/SwanLab](https://github.com/SwanHubX/SwanLab) | 开源AI训练跟踪和可视化工具，支持云和自托管，集成多种深度学习框架 | 4,453 | 🤖 AI | 🔥 Active | 2026-12-12 |
+| [alibaba/fastjson2](https://github.com/alibaba/fastjson2) | 高性能Java JSON序列化与反序列化库，支持JSONPath查询 | 4,439 | 🤖 AI | 🔥 Active | 2026-11-15 |
 | [dromara/hmily](https://github.com/dromara/hmily) | 分布式事务解决方案框架，支持TCC、XA等事务模式，适用于微服务架构 | 4,149 | 🤖 AI | 🕰️ Stable | 2024-07-14 |
 | [pqpo/SmartCropper](https://github.com/pqpo/SmartCropper) | 智能图片裁剪库，自动识别边框并通过透视变换矫正裁剪区域 | 4,138 | 🤖 AI | ✅ Maintained | 2026-08-07 |
 | [lencx/nofwl](https://github.com/lencx/nofwl) | 基于Tauri框架的跨平台桌面应用程序 | 4,118 | 🤖 AI | 🕰️ Stable | 2024-01-23 |
 | [yanzhenjie/AndServer](https://github.com/yanzhenjie/AndServer) | Android平台的Web服务器与Web框架 | 3,859 | 🤖 AI | ⚠️ Stale | 2023-06-07 |
 | [GangZhuo/BaiduPCS](https://github.com/GangZhuo/BaiduPCS) | 百度网盘命令行工具，用于在终端中管理百度网盘文件 | 3,536 | 🤖 AI | 📦 Archived | 2020-12-15 |
-| [leigest519/ScreenCoder](https://github.com/leigest519/ScreenCoder) | 将任意UI截图转换为干净可编辑的HTML和CSS代码的工具 | 3,025 | 🤖 AI | 🔥 Active | 2026-09-15 |
+| [leigest519/ScreenCoder](https://github.com/leigest519/ScreenCoder) | 将任意UI截图转换为干净可编辑的HTML和CSS代码的工具 | 3,024 | 🤖 AI | 🔥 Active | 2026-09-15 |
 | [supabase-community/database-build](https://github.com/supabase-community/database-build) | 浏览器内Postgres沙箱，支持AI辅助的数据库操作 | 2,951 | 🤖 AI | ✅ Maintained | 2026-06-03 |
 | [shyiko/mysql-binlog-connector-java](https://github.com/shyiko/mysql-binlog-connector-java) | MySQL二进制日志连接器，用于解析和消费binlog | 2,263 | 🤖 AI | ⚠️ Stale | 2023-04-15 |
 | [kaikramer/keystore-explorer](https://github.com/kaikramer/keystore-explorer) | Java密钥库管理图形化工具，替代keytool和jarsigner命令行操作 | 2,082 | 🤖 AI | 🔥 Active | 2026-12-09 |
-| [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 将Docling文档解析工具作为API服务运行 | 1,964 | 🤖 AI | 🔥 Active | 2026-12-11 |
+| [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 将Docling文档解析工具作为API服务运行 | 1,967 | 🤖 AI | 🔥 Active | 2026-12-11 |
 | [dromara/forest](https://github.com/dromara/forest) | Java声明式HTTP客户端框架，简化Java中的HTTP请求发送 | 1,948 | 🤖 AI | ✅ Maintained | 2026-01-26 |
 | [ofdrw/ofdrw](https://github.com/ofdrw/ofdrw) | 开源OFD文档处理库，支持文档生成、数字签名、合并、转换与导出等功能 | 1,909 | 🤖 AI | 🔥 Active | 2026-12-09 |
 | [alibaba/lowcode-demo](https://github.com/alibaba/lowcode-demo) | 面向扩展设计的企业级低代码技术体系与演示项目 | 1,851 | 🤖 AI | 🕰️ Stable | 2024-05-08 |
