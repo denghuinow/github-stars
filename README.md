@@ -2,16 +2,16 @@
 
 自动整理 [@denghuinow](https://github.com/denghuinow) 的 GitHub Star 收藏。
 
-**总计 498 个项目** · 🤖 AI 448 · 📌 Manual 6 · ⚙️ Rule 44
-中文描述 494/498 · 🔥 Active 243 · ⚠️ Stale 60 · 📦 Archived 21
+**总计 499 个项目** · 🤖 AI 448 · 📌 Manual 6 · ⚙️ Rule 45
+中文描述 495/499 · 🔥 Active 243 · ⚠️ Stale 60 · 📦 Archived 21
 
-最后同步：`2026-12-20 08:18 UTC`
+最后同步：`2026-12-21 09:04 UTC`
 
 ## 分类
 
 | Category | 中文说明 | Count | Index |
 |---|---|---:|---|
-| AI / Agents | 智能体、编码助手、MCP 与工具调用生态 | 96 | [查看](categories/ai-agents.md) |
+| AI / Agents | 智能体、编码助手、MCP 与工具调用生态 | 97 | [查看](categories/ai-agents.md) |
 | AI / LLM | 大语言模型、训练微调、NLP 与语音相关项目 | 45 | [查看](categories/ai-llm.md) |
 | AI / LLM Serving | 大模型推理、部署、加速与服务框架 | 26 | [查看](categories/ai-llm-serving.md) |
 | AI / RAG & Knowledge | RAG、知识库、向量检索与 GraphRAG | 27 | [查看](categories/ai-rag-knowledge.md) |
