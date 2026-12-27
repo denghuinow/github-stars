@@ -2,10 +2,10 @@
 
 自动整理 [@denghuinow](https://github.com/denghuinow) 的 GitHub Star 收藏。
 
-**总计 499 个项目** · 🤖 AI 448 · 📌 Manual 6 · ⚙️ Rule 45
-中文描述 495/499 · 🔥 Active 247 · ⚠️ Stale 59 · 📦 Archived 21
+**总计 500 个项目** · 🤖 AI 448 · 📌 Manual 6 · ⚙️ Rule 46
+中文描述 496/500 · 🔥 Active 250 · ⚠️ Stale 59 · 📦 Archived 21
 
-最后同步：`2026-12-25 09:07 UTC`
+最后同步：`2026-12-27 08:57 UTC`
 
 ## 分类
 
@@ -18,7 +18,7 @@
 | AI / NL2SQL | 自然语言转 SQL 与智能数据查询 | 7 | [查看](categories/ai-nl2sql.md) |
 | Quant / Finance | 量化交易、行情、投资组合与金融分析 | 7 | [查看](categories/quant-finance.md) |
 | Data / Visualization | 数据分析、图表、BI 与可视化工具 | 11 | [查看](categories/data-visualization.md) |
-| Dev Tools | IDE、CLI、调试、代码分析与开发效率工具 | 83 | [查看](categories/dev-tools.md) |
+| Dev Tools | IDE、CLI、调试、代码分析与开发效率工具 | 84 | [查看](categories/dev-tools.md) |
 | DevOps / Cloud | 容器、云原生、基础设施与运维自动化 | 21 | [查看](categories/devops-cloud.md) |
 | Embedded / Hardware | MCU、嵌入式、固件、电子与硬件开发 | 10 | [查看](categories/embedded-hardware.md) |
 | Networking / Security | 网络、代理、VPN、安全与渗透测试 | 44 | [查看](categories/networking-security.md) |
