@@ -3,9 +3,9 @@
 自动整理 [@denghuinow](https://github.com/denghuinow) 的 GitHub Star 收藏。
 
 **总计 500 个项目** · 🤖 AI 448 · 📌 Manual 6 · ⚙️ Rule 46
-中文描述 496/500 · 🔥 Active 250 · ⚠️ Stale 59 · 📦 Archived 21
+中文描述 496/500 · 🔥 Active 248 · ⚠️ Stale 60 · 📦 Archived 21
 
-最后同步：`2026-12-28 09:54 UTC`
+最后同步：`2026-12-29 09:42 UTC`
 
 ## 分类
 
