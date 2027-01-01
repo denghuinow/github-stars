@@ -4,11 +4,11 @@
 
 | Repository | 中文描述 | Stars | Classifier | Status | Last push |
 |---|---|---:|---|---|---|
-| [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) | 从文本生成流程图时序图等图表的可视化工具，类似Markdown语法 | 91,724 | 🤖 AI | 🔥 Active | 2026-12-30 |
-| [dataease/dataease](https://github.com/dataease/dataease) | 人人可用的开源BI工具，支持数据可视化和商业智能分析 | 24,824 | 🤖 AI | 🔥 Active | 2026-12-31 |
-| [microsoft/data-formulator](https://github.com/microsoft/data-formulator) | AI驱动的数据分析系统，支持数据连接探索和可视化 | 17,865 | 🤖 AI | 🔥 Active | 2026-12-29 |
-| [pyecharts/pyecharts](https://github.com/pyecharts/pyecharts) | Python Echarts绘图库，支持丰富的交互式图表可视化 | 15,778 | 🤖 AI | 🔥 Active | 2026-12-31 |
-| [datajuicer/data-juicer](https://github.com/datajuicer/data-juicer) | 面向基础模型的数据处理工具，支持数据分析和可视化流水线 | 7,375 | 🤖 AI | 🔥 Active | 2026-12-31 |
+| [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) | 从文本生成流程图时序图等图表的可视化工具，类似Markdown语法 | 91,734 | 🤖 AI | 🔥 Active | 2027-01-01 |
+| [dataease/dataease](https://github.com/dataease/dataease) | 人人可用的开源BI工具，支持数据可视化和商业智能分析 | 24,825 | 🤖 AI | 🔥 Active | 2027-01-01 |
+| [microsoft/data-formulator](https://github.com/microsoft/data-formulator) | AI驱动的数据分析系统，支持数据连接探索和可视化 | 17,876 | 🤖 AI | 🔥 Active | 2026-12-31 |
+| [pyecharts/pyecharts](https://github.com/pyecharts/pyecharts) | Python Echarts绘图库，支持丰富的交互式图表可视化 | 15,779 | 🤖 AI | 🔥 Active | 2027-01-01 |
+| [datajuicer/data-juicer](https://github.com/datajuicer/data-juicer) | 面向基础模型的数据处理工具，支持数据分析和可视化流水线 | 7,377 | 🤖 AI | 🔥 Active | 2027-01-01 |
 | [mljar/mercury](https://github.com/mljar/mercury) | 将Jupyter笔记本转换为可分享Web应用的工具，无需前端重写 | 4,358 | 🤖 AI | 🔥 Active | 2026-10-26 |
 | [mljar/plotai](https://github.com/mljar/plotai) | 使用ChatGPT在Python脚本或笔记本中直接创建Matplotlib图表的助手 | 361 | 📌 Manual | 🕰️ Stable | 2025-02-17 |
 | [nyanp/chat2plot](https://github.com/nyanp/chat2plot) | 通过对话与LLM交互生成数据可视化图表的工具 | 280 | 📌 Manual | ⚠️ Stale | 2023-11-19 |
